@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Swarm Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Manrope:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="frame">
+    <header>
+      <h1>Neon Swarm Lab</h1>
+      <p>Flocking AI + flow-field steering + spatial hash acceleration</p>
+    </header>
+    <canvas id="sim" width="1280" height="760"></canvas>
+    <section class="panel">
+      <span><b>Click</b>: Place repulsor</span>
+      <span><b>Shift+Click</b>: Remove nearest</span>
+      <span><b>R</b>: Randomize field</span>
+      <span><b>B</b>: Burst 80 agents</span>
+      <span><b>C</b>: Clear obstacles</span>
+    </section>
+  </main>
+  <script src="main.js"></script>
+</body>
+</html>
