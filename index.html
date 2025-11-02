@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Algorithm Arena: Dual Core</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <h1>Algorithm Arena <span>Dual Core</span></h1>
+      <div class="legend">
+        <div><b>P1</b> Move: WASD | Shoot: G | Dash: F | Drone: Q</div>
+        <div><b>P2</b> Move: Arrows | Shoot: L | Dash: K | Drone: /</div>
+      </div>
+    </header>
+
+    <section class="game-wrap">
+      <canvas id="game" width="1200" height="720"></canvas>
+      <div id="overlay" class="overlay"></div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>

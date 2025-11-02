@@ -1,0 +1,99 @@
+:root {
+  --bg0: #09121d;
+  --bg1: #102337;
+  --bg2: #1b3550;
+  --p1: #2ae8ff;
+  --p2: #ff6a8f;
+  --good: #80ffad;
+  --text: #e9f2ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  background:
+    radial-gradient(circle at 12% 18%, #173558 0%, transparent 40%),
+    radial-gradient(circle at 88% 84%, #402349 0%, transparent 45%),
+    linear-gradient(130deg, var(--bg0), var(--bg1) 45%, var(--bg2));
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.shell {
+  width: min(1260px, 96vw);
+  animation: rise 0.8s ease-out;
+}
+
+.topbar {
+  margin-bottom: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 16px;
+}
+
+h1 {
+  margin: 0;
+  font: 700 2rem/1 "Audiowide", sans-serif;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #d9e7ff;
+}
+
+h1 span {
+  color: #9cbcff;
+  font-size: 1.2rem;
+}
+
+.legend {
+  font-size: 0.86rem;
+  display: grid;
+  gap: 4px;
+  text-align: right;
+  color: #c7d9ff;
+}
+
+.game-wrap {
+  position: relative;
+  border-radius: 18px;
+  border: 1px solid #81a8ff44;
+  overflow: hidden;
+  box-shadow: 0 22px 55px #00000070, inset 0 0 40px #2c427744;
+}
+
+canvas {
+  display: block;
+  width: min(1200px, 96vw);
+  height: auto;
+  background: linear-gradient(180deg, #0f1f31, #0c1626);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  display: grid;
+  place-items: center;
+  font-family: "Audiowide", sans-serif;
+  font-size: clamp(1.5rem, 3vw, 2.4rem);
+  text-shadow: 0 0 18px #000;
+  color: #fff;
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(14px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
